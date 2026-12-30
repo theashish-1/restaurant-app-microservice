@@ -7,7 +7,7 @@ import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
 import java.util.TimeZone;
 
 @SpringBootApplication
-@EnableDiscoveryClient 
+@EnableDiscoveryClient
 public class RestaurentServiceApplication {
 
 	public static void main(String[] args) {

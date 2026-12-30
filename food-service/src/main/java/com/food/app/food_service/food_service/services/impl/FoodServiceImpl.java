@@ -102,14 +102,14 @@ public class FoodServiceImpl implements FoodService {
     @Override
     @Transactional(readOnly = true)
     public List<FoodItemResponseDto> getAllFoodItems() {
+        System.out.println("inside get all food items");
         return itemRepository.findAll().stream()
                 .map(this::mapToItemResponseDto)
                 .collect(Collectors.toList());
     }
 
-    @Override
-    @Transactional(readOnly = true)
     public FoodItemResponseDto getFoodItemById(Long id) {
+        System.out.println("inside getFoodItemById "+id);
         FoodItem item = itemRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Food Item not found with id: " + id));
 

@@ -3,6 +3,8 @@ package com.food.app.food_service.food_service.controller;
 import com.food.app.food_service.food_service.dto.FoodItemRequestDto;
 import com.food.app.food_service.food_service.dto.FoodItemResponseDto;
 import com.food.app.food_service.food_service.services.FoodService;
+
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
